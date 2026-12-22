@@ -19,7 +19,7 @@
 //   * It avoids the recycled Santa, coal, and naughty-list jokes
 //     and needs no context beyond itself.
 //
-// The program is deterministic: no network, no clock, no random
+// The program is fully deterministic: no network, no clock, no randomness
 // input, and no dependencies beyond the Node 22 standard library.
 // It assembles the tag from its clauses, validates it against the
 // competition gate (1 to 120 characters, single line, not blank,
